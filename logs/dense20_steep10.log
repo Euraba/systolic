@@ -1,0 +1,25 @@
+[W1016 11:51:50.014036136 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1155530752 bytes (free: 749338624, total: 6032654336).
+{"n": 75, "em": 0.95, "k": 20, "wrong_tokens": 1, "predicted_tokens": 117020}
+[W1016 11:52:02.243413353 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3529506816 bytes (free: 1047134208, total: 6032654336).
+[W1016 11:52:02.338021132 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3529506816 bytes (free: 405405696, total: 6032654336).
+[W1016 11:52:02.338181510 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3529506816 bytes (free: 405405696, total: 6032654336).
+Traceback (most recent call last):
+  File "evaldense.py", line 15, in <module>
+    bad = ((model(f, pos, nt, np_).argmax(-1) != tgt) & lm).any(-1)  # tokens with a wrong predicted field
+            ~~~~~^^^^^^^^^^^^^^^^^
+  File "<venv>/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<venv>/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "train.py", line 130, in forward
+    x = b(x, rk, rq, s.inv, mask)
+  File "<venv>/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<venv>/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "train.py", line 89, in forward
+    bias = -(F.softplus(s.slope_r)[:, None, None] * dr[:, None] + F.softplus(s.slope_c)[:, None, None] * dc[:, None])
+                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.29 GiB. GPU 0 has a total capacity of 5.62 GiB of which 386.62 MiB is free. Including non-PyTorch memory, this process has 4.52 GiB memory in use. Of the allocated memory 4.29 GiB is allocated by PyTorch, and 126.40 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

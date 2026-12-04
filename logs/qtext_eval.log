@@ -1,0 +1,7 @@
+sys: trainable 8.80M
+window vs dense: max |logit diff| 0.076171875
+{"eval": 10, "em": 1.0, "wrong_chars": 0}
+{"eval": 20, "em": 1.0, "wrong_chars": 0}
+{"eval": 50, "em": 0.6875, "wrong_chars": 5}
+{"eval": 100, "em": 0.5, "wrong_chars": 10}
+{"eval": 200, "em": 0.0, "wrong_chars": 23}

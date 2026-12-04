@@ -1,0 +1,4 @@
+{"task": "b2d", "case": "2^1000-1", "exact": true, "wrong_tokens": 0, "tokens": 1002000}
+{"task": "b2d", "case": "2^999", "exact": true, "wrong_tokens": 0, "tokens": 1002000}
+{"task": "b2d", "case": "10^301-1", "exact": true, "wrong_tokens": 0, "tokens": 1002000}
+{"task": "b2d", "case": "1010... (1000 bits)", "exact": true, "wrong_tokens": 0, "tokens": 1002000}

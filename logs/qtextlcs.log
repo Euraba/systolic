@@ -1,0 +1,20 @@
+sys: trainable 8.80M
+window vs dense: max |logit diff| 0.09375
+{"step": 0, "t": 3, "loss": 2.88328, "em10": 0.0, "em20": 0.0}
+[W1015 05:19:09.343710514 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 209715200 bytes (free: 22609920, total: 6032654336).
+{"step": 250, "t": 676, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 500, "t": 1393, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 750, "t": 2121, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 1000, "t": 2816, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 1250, "t": 3511, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 1500, "t": 4224, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 1750, "t": 4935, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 2000, "t": 5656, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 2250, "t": 6384, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 2500, "t": 7083, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 2750, "t": 7809, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 3000, "t": 8495, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"eval": 16, "em": 1.0, "wrong_chars": 0}
+{"eval": 32, "em": 1.0, "wrong_chars": 0}
+{"eval": 64, "em": 1.0, "wrong_chars": 0}
+{"eval": 128, "em": 1.0, "wrong_chars": 0}

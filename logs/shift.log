@@ -1,0 +1,9 @@
+t3    TV=0.480  P(t>=20) train=0.0026 test=0.0283
+t4    TV=0.410  P(t>=20) train=0.0054 test=0.0283
+q0.5  TV=0.366  P(t>=20) train=0.0066 test=0.0283
+q0.8  TV=0.331  P(t>=20) train=0.0076 test=0.0283
+q1.0  TV=0.317  P(t>=20) train=0.0084 test=0.0283
+t5    TV=0.353  P(t>=20) train=0.0074 test=0.0283
+t6    TV=0.310  P(t>=20) train=0.0096 test=0.0283
+t7    TV=0.283  P(t>=20) train=0.0112 test=0.0283
+t10   TV=0.207  P(t>=20) train=0.0163 test=0.0283

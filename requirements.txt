@@ -1,0 +1,5 @@
+# Tested with Python 3.13. Exact versions used for the paper: requirements-tested.txt
+torch>=2.5          # qwen_sys.py / qwen_text.py call scaled_dot_product_attention(..., enable_gqa=True)
+numpy
+safetensors         # pretrained LM weights (qwen_sys.py, qwen_text.py)
+matplotlib          # figures only (fig_layout.py, fig_lengths.py)

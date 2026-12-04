@@ -1,0 +1,88 @@
+ca: 13990 parameters
+step 0 loss 2.1400
+step 250 loss 0.0002
+step 500 loss 0.0001
+step 750 loss 0.0000
+step 1000 loss 0.0000
+step 1250 loss 0.0000
+step 1500 loss 0.0000
+step 1750 loss 0.0000
+step 1999 loss 0.0000
+trained in 56 s
+ca n = m =  10 (19 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16 | after 38 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16
+ca n = m =  16 (31 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16 | after 62 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16
+ca n = m =  32 (63 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8 | after 126 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8
+ca n = m =  64 (127 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8 | after 254 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8
+ca n = m = 128 (255 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 4/4 | after 510 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 4/4
+ca n = m = 256 (511 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 2/2
+certificate: 3060 neighbourhoods (20k instances, training range); 64x64 instances add 40; 0 conflicts; model right on 3100/3100, min logit margin 2.53
+ca: 13990 parameters
+step 0 loss 2.2884
+step 250 loss 0.0003
+step 500 loss 0.0001
+step 750 loss 0.0000
+step 1000 loss 0.0000
+step 1250 loss 0.0000
+step 1500 loss 0.0000
+step 1750 loss 0.0000
+step 1999 loss 0.0000
+trained in 56 s
+ca-nofreeze n = m =  10 (19 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16 | after 38 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16
+ca-nofreeze n = m =  16 (31 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16 | after 62 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 16/16
+ca-nofreeze n = m =  32 (63 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8 | after 126 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8
+ca-nofreeze n = m =  64 (127 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8 | after 254 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 8/8
+ca-nofreeze n = m = 128 (255 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 4/4 | after 510 loops: cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 4/4
+ca-nofreeze n = m = 256 (511 loops): cell err 0.00e+00, last-row dh err 0.00e+00, LCS exact 2/2
+certificate: 14812 neighbourhoods (20k instances, training range); 64x64 instances add 3116; 0 conflicts; model right on 17928/17928, min logit margin 2.95
+latent: 13990 parameters
+step 0 loss 3.7232
+step 250 loss 0.1857
+step 500 loss 0.0695
+step 750 loss 0.0074
+step 1000 loss 0.0034
+step 1250 loss 0.0022
+step 1500 loss 0.0005
+step 1750 loss 0.0011
+step 1999 loss 0.0004
+trained in 773 s
+latent n = m =  10 (19 loops): cell err 1.87e-03, last-row dh err 6.25e-03, LCS exact 15/16 | after 38 loops: cell err 1.25e-03, last-row dh err 0.00e+00, LCS exact 16/16
+latent n = m =  16 (31 loops): cell err 3.61e-02, last-row dh err 1.02e-01, LCS exact 4/16 | after 62 loops: cell err 4.66e-02, last-row dh err 1.09e-01, LCS exact 2/16
+latent n = m =  32 (63 loops): cell err 2.62e-01, last-row dh err 3.98e-01, LCS exact 0/8 | after 126 loops: cell err 2.71e-01, last-row dh err 4.06e-01, LCS exact 0/8
+latent n = m =  64 (127 loops): cell err 4.85e-01, last-row dh err 6.00e-01, LCS exact 0/8 | after 254 loops: cell err 4.94e-01, last-row dh err 6.09e-01, LCS exact 0/8
+latent n = m = 128 (255 loops): cell err 6.44e-01, last-row dh err 6.88e-01, LCS exact 0/4 | after 510 loops: cell err 6.49e-01, last-row dh err 6.93e-01, LCS exact 0/4
+latent n = m = 256 (511 loops): cell err 7.42e-01, last-row dh err 7.56e-01, LCS exact 0/2
+noisy: 13990 parameters
+step 0 loss 3.7067
+step 250 loss 0.1930
+step 500 loss 0.0809
+step 750 loss 0.0142
+step 1000 loss 0.0043
+step 1250 loss 0.0028
+step 1500 loss 0.0035
+step 1750 loss 0.0008
+step 1999 loss 0.0006
+trained in 756 s
+noisy n = m =  10 (19 loops): cell err 2.50e-03, last-row dh err 1.25e-02, LCS exact 14/16 | after 38 loops: cell err 6.25e-04, last-row dh err 0.00e+00, LCS exact 16/16
+noisy n = m =  16 (31 loops): cell err 2.59e-02, last-row dh err 6.64e-02, LCS exact 5/16 | after 62 loops: cell err 3.00e-02, last-row dh err 8.59e-02, LCS exact 5/16
+noisy n = m =  32 (63 loops): cell err 3.07e-01, last-row dh err 4.02e-01, LCS exact 0/8 | after 126 loops: cell err 3.15e-01, last-row dh err 4.41e-01, LCS exact 0/8
+noisy n = m =  64 (127 loops): cell err 5.34e-01, last-row dh err 5.76e-01, LCS exact 0/8 | after 254 loops: cell err 5.48e-01, last-row dh err 6.00e-01, LCS exact 0/8
+noisy n = m = 128 (255 loops): cell err 6.61e-01, last-row dh err 6.46e-01, LCS exact 0/4 | after 510 loops: cell err 6.71e-01, last-row dh err 6.54e-01, LCS exact 0/4
+noisy n = m = 256 (511 loops): cell err 7.15e-01, last-row dh err 7.13e-01, LCS exact 0/2
+outcome: 13990 parameters
+step 0 loss 2.2414
+step 250 loss 0.3459
+step 500 loss 0.0840
+step 750 loss 0.0645
+step 1000 loss 0.0256
+step 1250 loss 0.0161
+step 1500 loss 0.0066
+step 1750 loss 0.0163
+step 1999 loss 0.0157
+trained in 728 s
+outcome n = m =  10 (19 loops): cell err 6.96e-01, last-row dh err 1.88e-02, LCS exact 13/16 | after 38 loops: cell err 7.09e-01, last-row dh err 3.75e-02, LCS exact 12/16
+outcome n = m =  16 (31 loops): cell err 7.29e-01, last-row dh err 6.25e-02, LCS exact 7/16 | after 62 loops: cell err 7.48e-01, last-row dh err 1.02e-01, LCS exact 4/16
+outcome n = m =  32 (63 loops): cell err 7.85e-01, last-row dh err 3.28e-01, LCS exact 0/8 | after 126 loops: cell err 7.91e-01, last-row dh err 3.67e-01, LCS exact 0/8
+outcome n = m =  64 (127 loops): cell err 8.47e-01, last-row dh err 5.41e-01, LCS exact 0/8 | after 254 loops: cell err 8.47e-01, last-row dh err 5.39e-01, LCS exact 0/8
+outcome n = m = 128 (255 loops): cell err 8.40e-01, last-row dh err 6.46e-01, LCS exact 0/4 | after 510 loops: cell err 8.41e-01, last-row dh err 6.54e-01, LCS exact 0/4
+outcome n = m = 256 (511 loops): cell err 8.50e-01, last-row dh err 7.32e-01, LCS exact 0/2
+ALLDONE

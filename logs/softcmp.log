@@ -1,0 +1,3 @@
+{"ckpt": "runs/steep6.pt", "n": 50, "tokens": 11004, "argmax_disagree": 0, "max_logit_diff": 0.0002416372299194336}
+{"ckpt": "runs/steep10.pt", "n": 50, "tokens": 11004, "argmax_disagree": 0, "max_logit_diff": 0.9536244869232178}
+{"ckpt": "runs/steep10.pt", "n": 50, "tokens": 11004, "argmax_disagree": 0, "max_logit_diff": 3.4332275390625e-05}

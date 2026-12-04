@@ -1,0 +1,81 @@
+== TASK=data PROG=- TRAIN_MAX=10 NI=8000
+box 3x3: determined
+  F.f3 (51684 tokens): [(-1, 0, 'f3'), (-1, 0, 'f4'), (0, -1, 'f4')], held-out error 0.0000, conflicts 0
+  F.f4 (51684 tokens): [(-1, 0, 'f3'), (-1, 0, 'f4'), (0, -1, 'f4')], held-out error 0.0000, conflicts 0
+  R.f2 (43906 tokens): [(0, -1, 'f2')], held-out error 0.0000, conflicts 0
+  R.f3 (43906 tokens): [(-1, 1, 'f3'), (-1, 1, 'f4'), (0, -1, 'f2'), (-1, 1, 'f1')], held-out error 0.0008, conflicts 0
+  X.f1 (283106 tokens): [(-1, 0, 'f1')], held-out error 0.0000, conflicts 0
+  X.f2 (283106 tokens): [(0, -1, 'f2')], held-out error 0.0000, conflicts 0
+  X.f3 (283106 tokens): [(-1, 1, 'f3'), (-1, 1, 'f4'), (0, -1, 'f2'), (-1, 1, 'f1'), (-1, 0, 'f1')], held-out error 0.0235, conflicts 0
+  X.f4 (283106 tokens): [(-1, 0, 'f3'), (0, -1, 'f3'), (-1, 0, 'f4'), (0, -1, 'f2'), (-1, 0, 'f1')], held-out error 0.0078, conflicts 0
+data: window from data 3x3 (radii 1,1); hand-set (1, 2)
+== TASK=add PROG=- TRAIN_MAX=10 NI=4000
+box 5x3: determined
+  F.f3 (26267 tokens): [(-1, 0, 'f3'), (-1, 0, 'f4'), (0, -1, 'f4')], held-out error 0.0001, conflicts 0
+  F.f4 (26267 tokens): [(-1, 0, 'f3'), (-1, 0, 'f4'), (0, -1, 'f4')], held-out error 0.0001, conflicts 0
+  X.f3 (158485 tokens): [(-2, 0, 'f3'), (-1, 0, 'f1'), (-2, 0, 'f4')], held-out error 0.0000, conflicts 0
+  X.f4 (158485 tokens): [(-1, -1, 'f1'), (0, -1, 'f3'), (-2, -1, 'f3')], held-out error 0.0000, conflicts 0
+add: window from data 5x3 (radii 2,1); hand-set (2, 1)
+== TASK=div PROG=- TRAIN_MAX=16 NI=2000
+box 3x3: determined
+  A.f1 (161883 tokens): [(-1, 0, 'f1')], held-out error 0.0000, conflicts 0
+  A.f2 (161883 tokens): [(-1, -1, 'f3'), (0, -1, 'f2')], held-out error 0.0000, conflicts 0
+  A.f3 (161883 tokens): [(-1, 0, 'f1'), (0, -1, 'f4'), (-1, -1, 'f3'), (0, -1, 'f2')], held-out error 0.0000, conflicts 0
+  A.f4 (161883 tokens): [(-1, -1, 'f3'), (0, -1, 'f2'), (-1, 0, 'f1'), (0, -1, 'f4')], held-out error 0.0000, conflicts 0
+  B.f1 (161883 tokens): [(-1, 0, 'f1')], held-out error 0.0000, conflicts 0
+  B.f2 (161883 tokens): [(0, 1, 'f2'), (-1, 0, 'f3')], held-out error 0.0000, conflicts 0
+  B.f3 (161883 tokens): [(-1, 0, 'f2'), (0, 1, 'f2'), (-1, 0, 'f3')], held-out error 0.0000, conflicts 0
+div: window from data 3x3 (radii 1,1); hand-set (1, 2)
+== TASK=lcs PROG=- TRAIN_MAX=16 NI=3000
+box 3x3: determined
+  K.f3 (109412 tokens): [(0, -1, 'f3'), (-1, 0, 'f4'), (-1, -1, 'type'), (-1, 0, 'f3')], held-out error 0.0000, conflicts 0
+  K.f4 (109412 tokens): [(-1, 0, 'f4'), (0, -1, 'f3'), (-1, 0, 'type'), (-1, 0, 'f3')], held-out error 0.0000, conflicts 0
+  X.f1 (213514 tokens): [(0, -1, 'f1')], held-out error 0.0000, conflicts 0
+  X.f2 (213514 tokens): [(-1, 0, 'f2')], held-out error 0.0000, conflicts 0
+  X.f3 (213514 tokens): [(0, -1, 'f4'), (-1, 0, 'f3'), (-1, 0, 'f2'), (0, -1, 'f1')], held-out error 0.0000, conflicts 0
+  X.f4 (213514 tokens): [(-1, 0, 'f3'), (0, -1, 'f4'), (-1, 0, 'f2'), (0, -1, 'f1')], held-out error 0.0000, conflicts 0
+lcs: window from data 3x3 (radii 1,1); hand-set (1, 2)
+== TASK=sortt PROG=- TRAIN_MAX=16 NI=3000
+box 3x3: determined
+  S.f1 (303604 tokens): [(-1, 0, 'f1'), (-1, -1, 'f1'), (-1, 1, 'f1'), (-1, 0, 'f3')], held-out error 0.0001, conflicts 0
+  S.f3 (303604 tokens): [(0, -1, 'f3'), (-1, 1, 'f3')], held-out error 0.0000, conflicts 0
+sortt: window from data 3x3 (radii 1,1); hand-set (1, 1)
+== TASK=b2d PROG=- TRAIN_MAX=12 NI=3000
+box 3x3: determined
+  R.f3 (19523 tokens): [(-1, 1, 'f1')], held-out error 0.0000, conflicts 0
+  X.f1 (163483 tokens): [(-1, 1, 'f1')], held-out error 0.0000, conflicts 0
+  X.f2 (163483 tokens): [(-1, 0, 'f2'), (0, -1, 'f3')], held-out error 0.0000, conflicts 0
+  X.f3 (163483 tokens): [(-1, 0, 'f2')], held-out error 0.0000, conflicts 0
+b2d: window from data 3x3 (radii 1,1); hand-set (1, 1)
+== TASK=loops PROG=mul TRAIN_MAX=10 NI=3000
+box 3x3: determined
+  D.f2 (50428 tokens): [(-1, -1, 'f2')], held-out error 0.0000, conflicts 0
+  E.f4 (16633 tokens): [(0, -1, 'f3')], held-out error 0.0000, conflicts 0
+  S.f2 (16633 tokens): [(-1, -1, 'f2')], held-out error 0.0000, conflicts 0
+  S.f3 (16633 tokens): [], held-out error 0.0000, conflicts 0
+  X.f1 (91600 tokens): [(-1, 0, 'f1')], held-out error 0.0000, conflicts 0
+  X.f2 (91600 tokens): [(0, -1, 'f2')], held-out error 0.0000, conflicts 0
+  X.f3 (91600 tokens): [(0, -1, 'f2'), (-1, 0, 'f1'), (-1, 1, 'f4'), (0, -1, 'f3')], held-out error 0.0131, conflicts 0
+  X.f4 (91600 tokens): [(-1, 1, 'f4'), (0, -1, 'f3'), (-1, 0, 'f1'), (0, -1, 'f2')], held-out error 0.0131, conflicts 0
+loops: window from data 3x3 (radii 1,1); hand-set (1, 1)
+== TASK=loops PROG=b2d TRAIN_MAX=12 NI=2000
+box 3x3: determined
+  C.f1 (60046 tokens): [(-1, -1, 'f1')], held-out error 0.0000, conflicts 0
+  S.f1 (12880 tokens): [(0, -1, 'f1')], held-out error 0.0000, conflicts 0
+  X.f1 (107212 tokens): [(-1, 0, 'f2')], held-out error 0.0000, conflicts 0
+  X.f2 (107212 tokens): [(-1, 0, 'f2'), (0, -1, 'f1')], held-out error 0.0000, conflicts 0
+loops: window from data 3x3 (radii 1,1); hand-set (1, 1)
+== TASK=loops PROG=d2b TRAIN_MAX=10 NI=1000
+box 3x3: determined
+  E.f1 (18673 tokens): [(0, -1, 'f1')], held-out error 0.0000, conflicts 0
+  S.f1 (18673 tokens): [], held-out error 0.0000, conflicts 0
+  X.f1 (129922 tokens): [(-1, 0, 'f2')], held-out error 0.0000, conflicts 0
+  X.f2 (129922 tokens): [(-1, 0, 'f2'), (0, -1, 'f1')], held-out error 0.0000, conflicts 0
+loops: window from data 3x3 (radii 1,1); hand-set (1, 1)
+== TASK=loops PROG=bsort TRAIN_MAX=16 NI=1500
+box 3x3: determined
+  E.f2 (12538 tokens): [(0, -1, 'f1')], held-out error 0.0000, conflicts 0
+  S.f1 (12538 tokens): [(-1, 1, 'f2')], held-out error 0.0000, conflicts 0
+  X.f1 (124818 tokens): [(0, -1, 'f1'), (-1, 1, 'f2')], held-out error 0.0000, conflicts 0
+  X.f2 (124818 tokens): [(0, -1, 'f1'), (-1, 1, 'f2')], held-out error 0.0000, conflicts 0
+loops: window from data 3x3 (radii 1,1); hand-set (1, 1)

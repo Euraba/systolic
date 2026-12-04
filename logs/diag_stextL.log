@@ -1,0 +1,9 @@
+window: 0 wrong of 2326 []
+dense: 0 wrong of 2326 []
+max |window - dense| logit 0.083984375
+window: 0 wrong of 2326 []
+dense: 0 wrong of 2326 []
+max |window - dense| logit 0.109375
+window: 0 wrong of 2326 []
+dense: 0 wrong of 2326 []
+max |window - dense| logit 0.10546875

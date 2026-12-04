@@ -1,0 +1,3 @@
+{"n": 100, "m": 100, "em": 0.7, "k": 20, "tokens": 10501, "wrong_tokens": 7, "predicted_tokens": 206020, "sec": 0.2}
+{"n": 200, "m": 200, "em": 0.2, "k": 20, "tokens": 41001, "wrong_tokens": 30, "predicted_tokens": 812020, "sec": 0.7}
+{"n": 500, "m": 500, "em": 0.0, "k": 20, "tokens": 252501, "wrong_tokens": 223, "predicted_tokens": 5030020, "sec": 7.1}

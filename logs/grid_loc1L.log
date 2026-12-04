@@ -1,0 +1,14 @@
+{"n": 100, "em": 1.0, "k": 10, "tokens": 10501, "sec": 0.1}
+{"n": 200, "em": 1.0, "k": 10, "tokens": 41001, "sec": 0.6}
+{"n": 500, "em": 1.0, "k": 10, "tokens": 252501, "sec": 4.0}
+[W1014 02:27:34.181040406 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 20250624, total: 6032654336).
+[W1014 02:27:34.410195812 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 22347776, total: 6032654336).
+Traceback (most recent call last):
+  File "evalgrid.py", line 51, in <module>
+    lg = run(model, f, pos, nt, np_, nbr)
+  File "<venv>/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "evalgrid.py", line 28, in run
+    q, k, v = torch.cat([blk.qkv(blk.n1(x[a:a + chunk])) for a in range(0, L, chunk)]).view(L, 3, NH, D // NH).permute(1, 2, 0, 3)
+              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.88 GiB. GPU 0 has a total capacity of 5.62 GiB of which 701.31 MiB is free. Including non-PyTorch memory, this process has 4.38 GiB memory in use. Of the allocated memory 4.24 GiB is allocated by PyTorch, and 34.84 MiB is reserved by PyTorch but unallocated.

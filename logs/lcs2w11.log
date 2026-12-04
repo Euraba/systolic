@@ -1,0 +1,36 @@
+3.184684 M params
+{"step": 0, "t": 1, "loss": 2.69326, "em10": 0.0, "em20": 0.0}
+[W1018 05:19:54.481869550 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 260046848 bytes (free: 24313856, total: 6032654336).
+[W1018 05:19:57.108753492 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 285212672 bytes (free: 177405952, total: 6032654336).
+{"step": 500, "t": 186, "loss": 0.00039, "em10": 1.0, "em20": 1.0}
+{"step": 1000, "t": 381, "loss": 0.00013, "em10": 1.0, "em20": 1.0}
+{"step": 1500, "t": 577, "loss": 6e-05, "em10": 1.0, "em20": 1.0}
+{"step": 2000, "t": 775, "loss": 4e-05, "em10": 1.0, "em20": 1.0}
+{"step": 2500, "t": 971, "loss": 3e-05, "em10": 1.0, "em20": 1.0}
+{"step": 3000, "t": 1158, "loss": 2e-05, "em10": 1.0, "em20": 1.0}
+{"step": 3500, "t": 1347, "loss": 1e-05, "em10": 1.0, "em20": 1.0}
+{"step": 4000, "t": 1539, "loss": 1e-05, "em10": 1.0, "em20": 1.0}
+{"step": 4500, "t": 1729, "loss": 1e-05, "em10": 1.0, "em20": 1.0}
+{"step": 5000, "t": 1923, "loss": 1e-05, "em10": 1.0, "em20": 1.0}
+{"step": 5500, "t": 2116, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 6000, "t": 2310, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 6500, "t": 2499, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 7000, "t": 2692, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 7500, "t": 2886, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 8000, "t": 3080, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 8500, "t": 3279, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 9000, "t": 3477, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 9500, "t": 3668, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 10000, "t": 3862, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 10500, "t": 4054, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 11000, "t": 4247, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 11500, "t": 4440, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"step": 12000, "t": 4637, "loss": 0.0, "em10": 1.0, "em20": 1.0}
+{"eval": 10, "em": 1.0}
+{"eval": 15, "em": 1.0}
+{"eval": 20, "em": 1.0}
+{"eval": 30, "em": 1.0}
+{"eval": 50, "em": 1.0}
+{"eval": 75, "em": 1.0}
+[W1018 06:37:14.042186480 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 952107008 bytes (free: 143851520, total: 6032654336).
+{"eval": 100, "em": 1.0}

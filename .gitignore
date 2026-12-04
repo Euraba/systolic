@@ -1,0 +1,17 @@
+# checkpoints and run outputs (1.6 GB)
+runs/
+*.pt
+__pycache__/
+# release staging (weights are GitHub release assets)
+dist/
+# binary built from systolic/certify/patterns.cpp
+/patterns
+# generated tables and figures (systolic/report/)
+results/report/
+# kept on disk, not part of the public tree
+paper/
+trading/
+cl/
+PAPERS.md
+# local session state
+.claude/

@@ -1,0 +1,9 @@
+== TRAIN_MAX=4 STEPS=8000
+example outside support: ('X', 'X', 'A', 'A', 'A', 'A', 'A', 'X', 'X', '.', '.', '.', '.', '.', '.', '.', '.') [('query', (0, 8)), ('query', (1, 6)), ('query', (2, 0)), ('query', (3, 1))]
+{"task": "data", "train_max": 4, "q": null, "shapes_train": 37, "shapes_test": 20, "interior_share_test": 0.9322, "interior_per_instance": 0.371, "interior_exposure": 379443, "unseen_test_share": 0.00932, "win": [1, 2], "outside_support_test_share": 0.93569}
+== TRAIN_MAX=5 STEPS=8000
+example outside support: ('X', 'X', 'A', 'A', 'A', 'A', 'A', 'X', 'X', '.', '.', '.', '.', '.', '.', '.', '.') [((-1, 2), (0, 0))]
+{"task": "data", "train_max": 5, "q": null, "shapes_train": 38, "shapes_test": 20, "interior_share_test": 0.9322, "interior_per_instance": 1.174, "interior_exposure": 1202022, "unseen_test_share": 0.0, "win": [1, 2], "outside_support_test_share": 0.09567}
+== TRAIN_MAX=4 STEPS=26800
+example outside support: ('X', 'X', 'A', 'A', 'A', 'A', 'A', 'X', 'X', '.', '.', '.', '.', '.', '.', '.', '.') [('query', (0, 8)), ('query', (1, 6)), ('query', (2, 0)), ('query', (3, 1))]
+{"task": "data", "train_max": 4, "q": null, "shapes_train": 37, "shapes_test": 20, "interior_share_test": 0.9322, "interior_per_instance": 0.371, "interior_exposure": 1271135, "unseen_test_share": 0.00932, "win": [1, 2], "outside_support_test_share": 0.93569}

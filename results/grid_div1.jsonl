@@ -1,0 +1,9 @@
+{"n": 64, "m": 64, "em": 1.0, "k": 10, "tokens": 8449, "wrong_tokens": 0, "predicted_tokens": 83200, "sec": 0.2}
+{"n": 128, "m": 128, "em": 1.0, "k": 10, "tokens": 33281, "wrong_tokens": 0, "predicted_tokens": 330240, "sec": 0.7}
+{"n": 256, "m": 256, "em": 1.0, "k": 10, "tokens": 132097, "wrong_tokens": 0, "predicted_tokens": 1315840, "sec": 3.2}
+{"n": 512, "m": 512, "em": 1.0, "k": 5, "tokens": 526337, "wrong_tokens": 0, "predicted_tokens": 2626560, "sec": 8.0}
+{"n": 512, "m": 512, "em": 1.0, "k": 30, "tokens": 526337, "wrong_tokens": 0, "predicted_tokens": 15759360, "sec": 7.4}
+{"n": 512, "m": 32, "em": 1.0, "k": 30, "tokens": 34337, "wrong_tokens": 0, "predicted_tokens": 1013760, "sec": 0.5}
+{"n": 512, "m": 128, "em": 1.0, "k": 30, "tokens": 132737, "wrong_tokens": 0, "predicted_tokens": 3962880, "sec": 1.9}
+{"n": 512, "m": 256, "em": 1.0, "k": 30, "tokens": 263937, "wrong_tokens": 0, "predicted_tokens": 7895040, "sec": 3.8}
+{"n": 512, "m": 384, "em": 1.0, "k": 30, "tokens": 395137, "wrong_tokens": 0, "predicted_tokens": 11827200, "sec": 5.7}

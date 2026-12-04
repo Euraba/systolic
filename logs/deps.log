@@ -1,0 +1,16 @@
+t4 NI=1024000 train_tokens=5368291 distinct=817360 L=100 unseen_share=0.7875
+t4 NI=1024000 train_tokens=5368291 distinct=817360 L=500 unseen_share=0.8079
+t5 NI=1024000 train_tokens=8186659 distinct=1440543 L=100 unseen_share=0.6118
+t5 NI=1024000 train_tokens=8186659 distinct=1440543 L=500 unseen_share=0.6374
+t7 NI=1024000 train_tokens=15346155 distinct=2651849 L=100 unseen_share=0.2871
+t7 NI=1024000 train_tokens=15346155 distinct=2651849 L=500 unseen_share=0.3051
+t10 NI=1024000 train_tokens=29943330 distinct=3804081 L=100 unseen_share=0.0790
+t10 NI=1024000 train_tokens=29943330 distinct=3804081 L=500 unseen_share=0.0841
+t3 NI=1024000 train_tokens=3069703 distinct=306570 L=100 unseen_share=0.9260
+t3 NI=1024000 train_tokens=3069703 distinct=306570 L=500 unseen_share=0.9459
+t6 NI=1024000 train_tokens=11518038 distinct=2075071 L=100 unseen_share=0.4357
+t6 NI=1024000 train_tokens=11518038 distinct=2075071 L=500 unseen_share=0.4587
+t4L NI=3430400 train_tokens=18009535 distinct=1506129 L=100 unseen_share=0.5979
+t4L NI=3430400 train_tokens=18009535 distinct=1506129 L=500 unseen_share=0.6165
+t10x16k NI=2048000 train_tokens=59921994 distinct=4304325 L=100 unseen_share=0.0318
+t10x16k NI=2048000 train_tokens=59921994 distinct=4304325 L=500 unseen_share=0.0311

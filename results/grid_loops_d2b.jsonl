@@ -1,0 +1,4 @@
+{"n": 50, "m": 50, "em": 1.0, "k": 10, "tokens": 8734, "wrong_tokens": 0, "predicted_tokens": 86840, "sec": 0.1}
+{"n": 100, "m": 100, "em": 1.0, "k": 10, "tokens": 34066, "wrong_tokens": 0, "predicted_tokens": 339660, "sec": 0.5}
+{"n": 200, "m": 200, "em": 1.0, "k": 10, "tokens": 134530, "wrong_tokens": 0, "predicted_tokens": 1343300, "sec": 2.2}
+{"n": 400, "m": 400, "em": 1.0, "k": 10, "tokens": 534658, "wrong_tokens": 0, "predicted_tokens": 5342580, "sec": 8.9}

@@ -1,0 +1,44 @@
+3.185708 M params
+{"step": 0, "t": 1, "loss": 2.46409, "em10": 0.0, "em20": 0.0}
+{"step": 500, "t": 225, "loss": 0.01873, "em10": 0.0, "em20": 0.0}
+{"step": 1000, "t": 453, "loss": 0.00052, "em10": 1.0, "em20": 0.75}
+{"step": 1500, "t": 695, "loss": 0.00029, "em10": 1.0, "em20": 0.875}
+{"step": 2000, "t": 914, "loss": 0.0001, "em10": 1.0, "em20": 1.0}
+{"step": 2500, "t": 1133, "loss": 7e-05, "em10": 1.0, "em20": 1.0}
+{"step": 3000, "t": 1348, "loss": 5e-05, "em10": 1.0, "em20": 1.0}
+{"step": 3500, "t": 1568, "loss": 4e-05, "em10": 1.0, "em20": 1.0}
+{"step": 4000, "t": 1782, "loss": 0.14994, "em10": 0.0, "em20": 0.0}
+{"step": 4500, "t": 1990, "loss": 0.00025, "em10": 1.0, "em20": 1.0}
+{"step": 5000, "t": 2206, "loss": 0.00013, "em10": 1.0, "em20": 1.0}
+{"step": 5500, "t": 2440, "loss": 7e-05, "em10": 1.0, "em20": 1.0}
+{"step": 6000, "t": 2675, "loss": 5e-05, "em10": 1.0, "em20": 1.0}
+{"step": 6500, "t": 2904, "loss": 4e-05, "em10": 1.0, "em20": 1.0}
+{"step": 7000, "t": 3138, "loss": 3e-05, "em10": 1.0, "em20": 1.0}
+{"step": 7500, "t": 3373, "loss": 3e-05, "em10": 1.0, "em20": 1.0}
+{"step": 8000, "t": 3610, "loss": 3e-05, "em10": 1.0, "em20": 1.0}
+{"eval": 10, "em": 1.0}
+{"eval": 15, "em": 1.0}
+{"eval": 20, "em": 1.0}
+{"eval": 30, "em": 1.0}
+{"eval": 50, "em": 1.0}
+{"eval": 75, "em": 1.0}
+[W1016 13:15:36.811198564 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1935671296 bytes (free: 1118437376, total: 6032654336).
+[W1016 13:15:36.888813629 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1935671296 bytes (free: 1151991808, total: 6032654336).
+[W1016 13:15:36.888974598 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1935671296 bytes (free: 1151991808, total: 6032654336).
+Traceback (most recent call last):
+  File "train.py", line 199, in <module>
+    r = dict(eval=n, em=evaluate(model, n, n, k=16 if n <= 50 else 4))
+                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<venv>/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "train.py", line 170, in evaluate
+    lg = model(f, pos, nt, np_)
+  File "<venv>/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<venv>/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "train.py", line 123, in forward
+    mask &= (nxt_p[:, :, None, 1] - pos[:, None, :, 1]).abs() <= WC           # (B,Lq,Lk) bools only
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.80 GiB. GPU 0 has a total capacity of 5.62 GiB of which 1.07 GiB is free. Including non-PyTorch memory, this process has 3.82 GiB memory in use. Of the allocated memory 2.11 GiB is allocated by PyTorch, and 1.60 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

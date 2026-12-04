@@ -1,0 +1,13 @@
+3268 patterns in the sound superset (2884 seen on real instances); without the target type 3268 distinct, 0 with two labels; targets: X 2620, K 648
+target at (0, 0) float64: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38 -> exact at every length
+target at (0, 0) float32: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38 -> exact at every length; fp32 - fp64 margin: max |diff| 4.61e-05
+target at (10, 10) float64: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38
+target at (10, 10) float32: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38; fp32 - fp64 margin: max |diff| 4.09e-05
+target at (1000, 1000) float64: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38
+target at (1000, 1000) float32: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38; fp32 - fp64 margin: max |diff| 4.87e-05
+target at (10000, 10000) float64: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38
+target at (10000, 10000) float32: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38; fp32 - fp64 margin: max |diff| 2.54e-04
+target at (100000, 100000) float64: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38
+target at (100000, 100000) float32: right on 3268 of 3268, min margin 2.384, X 9.05, K 2.38; unseen-only min 2.38; fp32 - fp64 margin: max |diff| 3.47e-03
+target at (1000000, 1000000) float64: right on 3268 of 3268, min margin 2.385, X 9.05, K 2.38; unseen-only min 2.38
+target at (1000000, 1000000) float32: right on 3268 of 3268, min margin 2.388, X 9.05, K 2.39; unseen-only min 2.39; fp32 - fp64 margin: max |diff| 1.36e-02

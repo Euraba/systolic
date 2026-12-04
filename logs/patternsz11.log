@@ -1,0 +1,18 @@
+exhaustive n, m <=  1:       8 distinct patterns, 0 conflicts
+exhaustive n, m <=  2:     140 distinct patterns, 0 conflicts
+exhaustive n, m <=  3:     648 distinct patterns, 0 conflicts
+exhaustive n, m <=  4:    1444 distinct patterns, 0 conflicts
+exhaustive n, m <=  5:    2094 distinct patterns, 0 conflicts
+exhaustive n, m <=  6:    2526 distinct patterns, 0 conflicts
+exhaustive n, m <=  7:    2756 distinct patterns, 0 conflicts
+exhaustive n, m <=  8:    2850 distinct patterns, 0 conflicts
+exhaustive n, m <=  9:    2880 distinct patterns, 0 conflicts
+exhaustive n, m <= 10:    2884 distinct patterns, 0 conflicts
+exhaustive n, m <= 11:    2884 distinct patterns, 0 conflicts
+random training range (200k instances, 21026403 tokens): 2884 distinct, 0 conflicts, 0 not in exhaustive
+free-boundary regions: 3268 distinct, 0 conflicts; 384 not in exhaustive, 0 exhaustive not in it
+n = m =  32:    24320 tokens,   1500 distinct, conflicts 0; occurrences unseen in exhaustive 0, in training 0
+n = m =  64:    90880 tokens,   1712 distinct, conflicts 0; occurrences unseen in exhaustive 0, in training 0
+n = m = 128:   348160 tokens,   1849 distinct, conflicts 0; occurrences unseen in exhaustive 0, in training 0
+n = m = 256:   271360 tokens,   1389 distinct, conflicts 0; occurrences unseen in exhaustive 0, in training 0
+n = m = 512:  1069056 tokens,   1513 distinct, conflicts 0; occurrences unseen in exhaustive 0, in training 0

@@ -1,0 +1,4 @@
+sys: trainable 8.80M
+window vs dense: max |logit diff| 0.046875
+stream vs window: max |logit diff| 0.140625 same argmax True
+{"eval": 500, "em": 0.5, "wrong_chars": 2}
